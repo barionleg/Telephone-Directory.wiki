@@ -5,6 +5,7 @@ https://barionleg.github.io/Telephone-Directory/index.html
 
 <img width="956" height="211" alt="image" src="https://github.com/user-attachments/assets/da4d1655-62dc-4147-925e-32487e492871" />
 
+<img width="939" height="315" alt="image" src="https://github.com/user-attachments/assets/35a6a87a-bdcd-4c22-8bf6-d314ff484e4e" />
 
 
 # Telephone-Directory
